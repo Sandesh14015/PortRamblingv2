@@ -59,3 +59,10 @@ h1, h2, h3, p { margin: 0; }
 .empty-panel { margin-top: 17px; min-height: 180px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px dashed #31415a; border-radius: 11px; background: #0e1728; text-align: center; }
 .empty-icon { color: #66d6b5; font-size: 31px; line-height: 1; }.empty-panel h3 { margin-top: 9px; font-size: 14px; }.empty-panel p { margin-top: 5px; color: #8396ae; font-size: 12px; }
 @media (max-width: 960px) { .content { padding: 30px 26px; }.orbit { right: 3%; opacity: .3; } }
+.listeners { overflow-x: auto; }
+.listeners table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.listeners td, .listeners th { text-align: left; padding: 10px 7px; border-bottom: 1px solid #263248; overflow-wrap: anywhere; }
+.listeners button, .port-link { background: #183a3b; color: #aaefd9; border: 1px solid #37615e; border-radius: 6px; padding: 6px 10px; margin: 3px; cursor: pointer; }
+.port-link { margin-top: 18px; }
+.listeners button:disabled { opacity: .5; }
+.port-confirm { padding: 12px; background: #202d41; }

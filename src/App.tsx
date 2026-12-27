@@ -1,3 +1,4 @@
+import Ports from "./Ports";
 import { useState } from "react";
 import { getCurrentWindow } from "@tauri-apps/api/window";
 
@@ -68,54 +69,12 @@ export default function App() {
               <h1>{page}</h1>
               <p>{page === "Dashboard" ? "Your local development command center." : `${page} workspace`}</p>
             </div>
-            <span className="phase-badge">PHASE 1 · FOUNDATION</span>
+
           </div>
 
-          <section className="welcome-panel" aria-labelledby="welcome-title">
-            <div className="panel-glow" />
-            <div className="panel-content">
-              <span className="panel-kicker">PORT RAMBLING</span>
-              <h2 id="welcome-title">The workspace is ready.</h2>
-              <p>
-                The native app and interface are in place. Live port discovery and process
-                controls arrive in phase two.
-              </p>
-              <div className="milestones">
-                <span><b>✓</b> Desktop shell</span>
-                <span><b>✓</b> Navigation</span>
-                <span><b className="pending">○</b> Live port scan</span>
-              </div>
-            </div>
-            <div className="orbit" aria-hidden="true"><i /><i /><i /></div>
-          </section>
-
-          <div className="section-heading">
-            <h2>Overview</h2>
-            <span>Live metrics begin in phase two</span>
-          </div>
-          <div className="metric-grid">
-            <Metric label="Listening ports" icon="◉" />
-            <Metric label="Active connections" icon="⌁" />
-            <Metric label="Detected services" icon="▤" />
-          </div>
-
-          <section className="empty-panel">
-            <span className="empty-icon">◎</span>
-            <h3>No port data yet</h3>
-            <p>The next phase connects this dashboard to the local port scanner.</p>
-          </section>
+          {page === "Ports" ? <Ports /> : page === "Dashboard" ? <section className="welcome-panel"><div className="panel-content"><h2>Local port activity</h2><p>Inspect listening TCP ports and manage development processes.</p><button className="port-link" onClick={() => setPage("Ports")}>Open ports</button></div></section> : <p>This view is planned for a later phase.</p>}
         </main>
       </div>
-    </div>
-  );
-}
-
-function Metric({ label, icon }: { label: string; icon: string }) {
-  return (
-    <div className="metric">
-      <span className="metric-icon" aria-hidden="true">{icon}</span>
-      <span className="metric-value">—</span>
-      <span className="metric-label">{label}</span>
     </div>
   );
 }

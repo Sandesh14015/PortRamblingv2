@@ -1,6 +1,6 @@
 # PortRambling
 
-PortRambling is a desktop port management app inspired by [PortPal](https://github.com/wisher567/Portpal). This repository currently contains the phase-one foundation: a Tauri 2 native window and a React/TypeScript interface.
+PortRambling is a desktop port management app inspired by [PortPal](https://github.com/wisher567/Portpal). The Windows Ports view lists local TCP listeners, their processes, and recognized Node projects. Refresh to rescan. Stop is available for Node, Python, Deno, and Bun processes owned by the current user in the same session. Restart supports direct Node launches with one absolute script argument and starts the script in its project directory.
 
 ## Run locally
 
@@ -18,7 +18,7 @@ On Windows, use a 64-bit Rust and C/C++ toolchain. A 32-bit MinGW installation c
 ## Progress
 
 - [x] Phase 1: native app shell, frontend, navigation, and build configuration
-- [ ] Phase 2: local port scanner and process controls
+- [x] Phase 2: local port scanner and process controls
 - [ ] Phase 3: live dashboard
 - [ ] Phase 4: traffic, events, and service grouping
 - [ ] Phase 5: interactive port map
