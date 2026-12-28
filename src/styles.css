@@ -66,3 +66,15 @@ h1, h2, h3, p { margin: 0; }
 .port-link { margin-top: 18px; }
 .listeners button:disabled { opacity: .5; }
 .port-confirm { padding: 12px; background: #202d41; }
+
+.content { min-width: 0; }
+.port-metrics { margin: 0; }
+.port-metrics .metric { min-height: 90px; }
+.port-metrics .metric-value { margin-left: 0; }
+.scan-status, .port-filters { display: flex; align-items: center; gap: 12px; }
+.port-filters { flex-wrap: wrap; margin-bottom: 16px; color: #aab7ca; font-size: 12px; }
+.port-filters label { display: grid; gap: 6px; }
+.port-filters label:first-child { flex: 1 1 230px; }
+.port-filters input, .port-filters select { font: inherit; color: #edf2ff; background: #111a2c; border: 1px solid #394b65; border-radius: 6px; padding: 8px 10px; }
+.port-table { overflow-x: auto; }
+.scan-notice { margin: 12px 0; overflow-wrap: anywhere; }

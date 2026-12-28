@@ -72,7 +72,7 @@ export default function App() {
 
           </div>
 
-          {page === "Ports" ? <Ports /> : page === "Dashboard" ? <section className="welcome-panel"><div className="panel-content"><h2>Local port activity</h2><p>Inspect listening TCP ports and manage development processes.</p><button className="port-link" onClick={() => setPage("Ports")}>Open ports</button></div></section> : <p>This view is planned for a later phase.</p>}
+          {page === "Ports" || page === "Dashboard" ? <Ports dashboard={page === "Dashboard"} /> : <p>This view is planned for a later phase.</p>}
         </main>
       </div>
     </div>
